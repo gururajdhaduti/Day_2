@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(105, 177, 224);
+}
+p{
+    color: rgb(43, 10, 121);
+}
+h1{
+    font-weight: bold;
+    color: coral;
+    text-align: center;
+    text-decoration: underline;
+    
+}
+
